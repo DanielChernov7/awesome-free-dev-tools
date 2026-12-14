@@ -2,9 +2,9 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-free-dev-tools/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-49-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-50-orange.svg)]()
 
-> Free dev tools: 49 free developer tools for API testing, everyday utilities, code playgrounds, databases and infrastructure - no credit card required. For developers who want useful tools without a paywall; every entry is verified before listing, one line per entry.
+> Free dev tools: 50 free developer tools for API testing, everyday utilities, code playgrounds, databases and infrastructure - no credit card required. For developers who want useful tools without a paywall; every entry is verified before listing, one line per entry.
 
 ## Why This List - Free Developer Tools With No Credit Card
 The natural sequel to awesome-free-llm-apis - same promise ("free, no card"), wider topic, and none of the rate-limit checking that made the first list heavy.
@@ -65,6 +65,7 @@ The natural sequel to awesome-free-llm-apis - same promise ("free, no card"), wi
 | [RegexTester.dev](https://www.regextester.dev/blog/regex-debugger) | Free regex tester and step-through debugger with real engines, backtracking trace and benchmarks, no account |
 | [Detour](https://detourssh.com/) | Free open-source SSH, SFTP and tunnel client for desktop and mobile, no account or telemetry |
 | [SplitNest](https://splitnest.dev) | Free MIT Windows 11 terminal workspace for coding agents, with PowerShell and WSL split panes and live agent status on every tab |
+| [Free AI Agent Tools](https://www.dplouffe.ca/tools/) | Five free browser tools for LLM pricing, agent cost, architecture and production readiness - no sign-up, inputs stay in your browser |
 
 ## Code Playgrounds
 
