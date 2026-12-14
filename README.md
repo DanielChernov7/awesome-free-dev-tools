@@ -1,12 +1,12 @@
-# awesome-free-dev-tools 💻
+# Free Dev Tools - awesome-free-dev-tools 💻
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-free-dev-tools/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
 [![Entries](https://img.shields.io/badge/entries-49-orange.svg)]()
 
-> Free developer tools, no credit card. Curated, simple, and free to use - one line per entry.
+> Free dev tools: 49 free developer tools for API testing, everyday utilities, code playgrounds, databases and infrastructure - no credit card required. For developers who want useful tools without a paywall; every entry is verified before listing, one line per entry.
 
-## Why This List
+## Why This List - Free Developer Tools With No Credit Card
 The natural sequel to awesome-free-llm-apis - same promise ("free, no card"), wider topic, and none of the rate-limit checking that made the first list heavy.
 
 ## Contents
@@ -14,6 +14,7 @@ The natural sequel to awesome-free-llm-apis - same promise ("free, no card"), wi
 - [Everyday Utilities](#everyday-utilities)
 - [Code Playgrounds](#code-playgrounds)
 - [Databases and Infra](#databases-and-infra)
+- [Related Lists](#related-lists)
 - [Contributing](#contributing)
 - [License](#license)
 
@@ -82,6 +83,19 @@ The natural sequel to awesome-free-llm-apis - same promise ("free, no card"), wi
 | [Strict](https://strict.ai) | Turn spare Mac and Linux machines into self-hosted GitHub Actions runners, free forever |
 | [Tallhorn](https://tallhorn.app) | Native MongoDB client for Mac - free version with document browser, queries, pipelines and explain plans, no account |
 | [Postbird](https://postbirdapp.com) | Lightweight open-source PostgreSQL GUI for Mac, Windows and Linux with an AI SQL assistant, free MIT with no account |
+
+## Related Lists
+
+- [awesome-free-llm-apis](https://github.com/amardeeplakshkar/awesome-free-llm-apis) - best free LLM APIs with no credit card required
+- [awesome-free-ai-tools](https://github.com/amardeeplakshkar/awesome-free-ai-tools) - free AI tools
+- [awesome-free-hosting](https://github.com/amardeeplakshkar/awesome-free-hosting) - free hosting services
+- [awesome-no-signup-tools](https://github.com/amardeeplakshkar/awesome-no-signup-tools) - tools with no sign-up
+- [awesome-browser-extensions](https://github.com/amardeeplakshkar/awesome-browser-extensions) - browser extensions for developers
+- [awesome-open-source-alternatives](https://github.com/amardeeplakshkar/awesome-open-source-alternatives) - open source alternatives
+- [awesome-remote-coding-agents](https://github.com/amardeeplakshkar/awesome-remote-coding-agents) - remote coding agents
+- [awesome-cursor-coding-plugins](https://github.com/amardeeplakshkar/awesome-cursor-coding-plugins) - Cursor coding plugins
+- [awesome-github-profile-tools](https://github.com/amardeeplakshkar/awesome-github-profile-tools) - GitHub profile tools
+- [awesome-coding-agent-video-tools](https://github.com/amardeeplakshkar/awesome-coding-agent-video-tools) - video tools for coding agents
 
 ## Contributing
 See CONTRIBUTING.md. The short version: fork this repo, add your entry as one line in the right table, open a pull request. Rules: the tool must be free, no credit card required. No trial-only tools. One entry per tool.
