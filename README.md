@@ -66,6 +66,7 @@ The natural sequel to awesome-free-llm-apis - same promise ("free, no card"), wi
 | [Detour](https://detourssh.com/) | Free open-source SSH, SFTP and tunnel client for desktop and mobile, no account or telemetry |
 | [SplitNest](https://splitnest.dev) | Free MIT Windows 11 terminal workspace for coding agents, with PowerShell and WSL split panes and live agent status on every tab |
 | [Free AI Agent Tools](https://www.dplouffe.ca/tools/) | Five free browser tools for LLM pricing, agent cost, architecture and production readiness - no sign-up, inputs stay in your browser |
+| [AutoCat](https://autocatsol.com/dev/) | 176 free browser tools - developer utilities such as timestamp, cron and PDF merge, plus Solana token checks that read public on-chain data, with no sign-up, no install and no card |
 
 ## Code Playgrounds
 
