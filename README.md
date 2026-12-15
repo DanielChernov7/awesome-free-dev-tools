@@ -53,6 +53,7 @@ The natural sequel to awesome-free-llm-apis - same promise ("free, no card"), wi
 | [JSON Crack](https://jsoncrack.com/) | Visualise JSON as interactive graphs |
 | [BestJSON](https://bestjson.com/) | Format, validate, repair, compare and query JSON locally in the browser |
 | [MicroTools](https://tools.splitlight.ai) | 18+ free developer utilities that run in the browser, no sign-up |
+| [FairValid](https://fairvalid.com/pricing) | Check supplied email addresses through a web app or API; account required, 300 monthly free credits shared with FairMatch, paid additional use |
 | [Postmaster of Puppets](https://postmasterofpuppets.com/) | Check if anyone can send email as your domain from its MX, SPF, DKIM and DMARC records |
 | [SimDrop](https://rxliuli.com/project/sim-drop/) | Puts every running iOS simulator in the Finder sidebar so you can drag files in and out - free and open source |
 | [Ceshousu Dev & Contrast Tools](https://ceshousu.com/en/collections/developer-typing-and-coding-drills/) | Free browser-based code typing speed benchmark, mechanical keyboard chatter check, and WCAG 2.2 color contrast tester |
